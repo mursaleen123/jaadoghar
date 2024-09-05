@@ -1,9 +1,7 @@
 .idea/
-.vscode/
 node_modules/
 build/
 tmp/
 temp/
-.env
-/.env
 /build
+config.bat
