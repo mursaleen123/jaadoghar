@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "type": "module",
-    "start": "env-cmd -f .env nodemon server.js",
-    "dev": "env-cmd -f .env nodemon server.js",
+    "start": "node init && env-cmd -f .env nodemon server.js",
+    "dev": "node init && env-cmd -f .env nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
@@ -28,6 +28,7 @@
     "functions-have-names": "^1.2.3",
     "handlebars": "^4.7.8",
     "helmet": "^6.0.1",
+    "ics": "^3.7.6",
     "install": "^0.13.0",
     "jsonwebtoken": "^9.0.2",
     "juice": "^9.1.0",
